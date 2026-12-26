@@ -17,9 +17,8 @@ const POSTS = [
 const WORK = POSTS;
 
 const TOOLKIT = [
-  { label: "Design", clips: ["Photoshop", "Illustrator", "InDesign", "Figma"] },
-  { label: "Motion", clips: ["Premiere Pro", "After Effects", "DaVinci Resolve"] },
-  { label: "Social", clips: ["CapCut", "Canva", "Lightroom"] },
+ { label: "Design", clips: ["Edits", "Capcut"] },
+  { label: "Social", clips: ["CapCut", "Canva"] },
 ];
 
 const FEED = POSTS.slice(0, 6);
