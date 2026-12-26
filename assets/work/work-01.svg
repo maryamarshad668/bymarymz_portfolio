@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" width="900" height="1125">
+  <defs>
+    <linearGradient id="g1" x1="100%" y1="50%" x2="0%" y2="50%">
+      <stop offset="0%" stop-color="#FF7A45"/>
+      <stop offset="100%" stop-color="#14181D"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.06 0"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+    <style>
+      :root { --s-a: #FF7A45; --s-b: #14181D; }
+    </style>
+  </defs>
+  <rect width="900" height="1125" fill="#14181D"/>
+  <rect width="900" height="1125" fill="url(#g1)" opacity="0.55"/>
+  <g style="--s-a:#FF7A45;--s-b:#14181D;">
+    <rect x="333.0" y="679.4" width="308.0" height="414.1" fill="url(#g1)" opacity="0.25" transform="rotate(-1.5 333.0 679.4)"/>
+<rect x="172.6" y="806.8" width="233.0" height="395.3" fill="none" opacity="0.23" transform="rotate(-13.4 172.6 806.8)"/>
+<rect x="781.2" y="588.6" width="147.4" height="433.3" fill="url(#g1)" opacity="0.28" transform="rotate(-22.9 781.2 588.6)"/>
+<circle cx="741.2" cy="303.1" r="245.5" fill="none" opacity="0.24"/>
+<polygon points="355.5,901.0 560.1,629.3 158.9,710.0" fill="var(--s-a)" opacity="0.2"/>
+  </g>
+  <rect width="900" height="1125" fill="transparent" filter="url(#grain)"/>
+</svg>
